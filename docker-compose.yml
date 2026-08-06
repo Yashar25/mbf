@@ -1,0 +1,8 @@
+version: '3.4'
+
+services:
+  scratchcatch.api:
+    image: ${DOCKER_REGISTRY-}scratchcatchapi
+    build:
+      context: .
+      dockerfile: Scratch Catch.API/Dockerfile

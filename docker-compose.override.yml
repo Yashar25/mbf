@@ -1,0 +1,89 @@
+version: '3.8'
+
+services:
+  scratchcatch.api:
+    build:
+      context: ./Scratch Catch.API
+      dockerfile: Dockerfile
+    container_name: scratchcatch.api
+    restart: always
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development 
+      - ASPNETCORE_HTTP_PORTS=8080
+      - TZ=Asia/Tehran
+      
+      - From-mail=mbf.group.2022@gmail.com
+      - AppPassword=zjhd prsn vufy zypd
+      - SmtpServer=smtp.gmail.com
+      - SmtpPort=587
+      
+      - DBConnection=Server=scratchcatch.db;Database=main;Uid=root;Pwd=89309df4-7a2d-45a9-4768-d697572db520
+      
+      - REDIS_HOST=scratchcatch.redis
+      - REDIS_PORT=6379
+
+    ports:
+      - "8080:8080"
+
+    volumes:
+      - ${APPDATA}/Microsoft/UserSecrets:/home/app/.microsoft/usersecrets:ro
+      - ${APPDATA}/ASP.NET/Https:/home/app/.aspnet/https:ro
+
+      - ./uploads:/app/uploads
+
+    depends_on:
+      scratchcatch.db:
+        condition: service_healthy
+
+  scratchcatch.db:
+    image: mariadb
+    container_name: Scratch_Catch.db
+    environment:
+        MYSQL_ROOT_PASSWORD: "89309df4-7a2d-45a9-4768-d697572db520"
+        MYSQL_PASSWORD: "89309df4-7a2d-45a9-4768-d697572db520"
+        TZ: Asia/Tehran
+    restart: always
+    ports:
+        - "3309:3306"
+    healthcheck:
+        test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+        interval: 10s
+        timeout: 10s
+        retries: 3
+    volumes:
+      - mariadb_data:/var/lib/mysql
+
+  worker:
+    build:
+      context: ./worker
+      dockerfile: Dockerfile
+    container_name: scratchcatch.worker
+
+    restart: always
+
+    environment:
+      - REDIS_HOST=scratchcatch.redis
+      - REDIS_PORT=6379
+    volumes:
+      - ./uploads:/app/uploads
+      - ./models:/app/models
+    depends_on:
+      scratchcatch.redis:
+        condition: service_healthy
+        
+  scratchcatch.redis:
+    image: redis
+    container_name: Scratch_Catch.redis
+    restart: always
+    environment:
+        TZ: Asia/Tehran
+    ports:
+      - '6379:6379'
+    healthcheck:
+        test: ["CMD", "redis-cli", "ping"]
+        interval: 5s
+        timeout: 3s
+        retries: 3
+
+volumes:
+  mariadb_data: 

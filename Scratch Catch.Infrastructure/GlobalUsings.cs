@@ -1,0 +1,14 @@
+﻿global using iTextSharp.text;
+global using iTextSharp.text.pdf;
+global using MySql.Data.MySqlClient;
+global using Newtonsoft.Json;
+global using Scratch_Catch.Application.Abstractions.DatabaseBackups;
+global using Scratch_Catch.Application.Abstractions.Email;
+global using Scratch_Catch.Application.Abstractions.VehicleService;
+global using Scratch_Catch.Domain.Entities.MainDomain;
+global using Scratch_Catch.Domain.Entities.SystemFiles;
+global using Scratch_Catch.Domain.Shared;
+global using Shared.Constants;
+global using System.Globalization;
+global using System.Net;
+global using System.Net.Mail;

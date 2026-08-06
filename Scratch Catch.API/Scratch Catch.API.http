@@ -1,0 +1,6 @@
+@Scratch_Catch.API_HostAddress = http://localhost:5294
+
+GET {{Scratch_Catch.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

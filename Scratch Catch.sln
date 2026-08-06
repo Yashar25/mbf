@@ -1,0 +1,71 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Src", "Src", "{1DA48284-6076-4559-8299-0987FCCDC1E1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Scratch Catch.API", "Scratch Catch.API\Scratch Catch.API.csproj", "{885E2ECC-D3A5-464D-97FA-64B75532BEBF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Scratch Catch.Application", "Scratch Catch.Application\Scratch Catch.Application.csproj", "{30A661B9-6401-4D60-81CE-C7AFA01EA861}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Scratch Catch.Domain", "Scratch Catch.Domain\Scratch Catch.Domain.csproj", "{2C8DECE6-D140-4E9B-BB42-4BD3D800C6AF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Scratch Catch.Persistence", "Scratch Catch.Persistence\Scratch Catch.Persistence.csproj", "{36FD6E8B-EE82-493C-9A2D-5EC3729F1DF9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Scratch Catch.Infrastructure", "Scratch Catch.Infrastructure\Scratch Catch.Infrastructure.csproj", "{10B129E4-BD28-4917-9AD2-8296BEF5FFAC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Shared", "Shared\Shared.csproj", "{E7CA4A82-D927-4AF4-AADC-23B6CB059AD4}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{B9803BFD-906E-4DEA-AF3B-3E7540F3A662}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{885E2ECC-D3A5-464D-97FA-64B75532BEBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{885E2ECC-D3A5-464D-97FA-64B75532BEBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{885E2ECC-D3A5-464D-97FA-64B75532BEBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{885E2ECC-D3A5-464D-97FA-64B75532BEBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30A661B9-6401-4D60-81CE-C7AFA01EA861}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30A661B9-6401-4D60-81CE-C7AFA01EA861}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30A661B9-6401-4D60-81CE-C7AFA01EA861}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30A661B9-6401-4D60-81CE-C7AFA01EA861}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C8DECE6-D140-4E9B-BB42-4BD3D800C6AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C8DECE6-D140-4E9B-BB42-4BD3D800C6AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C8DECE6-D140-4E9B-BB42-4BD3D800C6AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C8DECE6-D140-4E9B-BB42-4BD3D800C6AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36FD6E8B-EE82-493C-9A2D-5EC3729F1DF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36FD6E8B-EE82-493C-9A2D-5EC3729F1DF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36FD6E8B-EE82-493C-9A2D-5EC3729F1DF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36FD6E8B-EE82-493C-9A2D-5EC3729F1DF9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10B129E4-BD28-4917-9AD2-8296BEF5FFAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10B129E4-BD28-4917-9AD2-8296BEF5FFAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10B129E4-BD28-4917-9AD2-8296BEF5FFAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10B129E4-BD28-4917-9AD2-8296BEF5FFAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7CA4A82-D927-4AF4-AADC-23B6CB059AD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7CA4A82-D927-4AF4-AADC-23B6CB059AD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7CA4A82-D927-4AF4-AADC-23B6CB059AD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7CA4A82-D927-4AF4-AADC-23B6CB059AD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9803BFD-906E-4DEA-AF3B-3E7540F3A662}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9803BFD-906E-4DEA-AF3B-3E7540F3A662}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9803BFD-906E-4DEA-AF3B-3E7540F3A662}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9803BFD-906E-4DEA-AF3B-3E7540F3A662}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{885E2ECC-D3A5-464D-97FA-64B75532BEBF} = {1DA48284-6076-4559-8299-0987FCCDC1E1}
+		{30A661B9-6401-4D60-81CE-C7AFA01EA861} = {1DA48284-6076-4559-8299-0987FCCDC1E1}
+		{2C8DECE6-D140-4E9B-BB42-4BD3D800C6AF} = {1DA48284-6076-4559-8299-0987FCCDC1E1}
+		{36FD6E8B-EE82-493C-9A2D-5EC3729F1DF9} = {1DA48284-6076-4559-8299-0987FCCDC1E1}
+		{10B129E4-BD28-4917-9AD2-8296BEF5FFAC} = {1DA48284-6076-4559-8299-0987FCCDC1E1}
+		{E7CA4A82-D927-4AF4-AADC-23B6CB059AD4} = {1DA48284-6076-4559-8299-0987FCCDC1E1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C3AEBA6-AAD1-4B7A-BA2B-960AA45DEA1E}
+	EndGlobalSection
+EndGlobal
